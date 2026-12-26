@@ -71,19 +71,35 @@ Download [SHA256SUMS](https://github.com/IamHamud/LockFocus/releases/download/v1
 - Reminders require the app to be running. Tray and notification support depend on the desktop environment.
 - Windows installation and native desktop behavior still need tester feedback. Linux checks used a virtual display and an extracted AppImage.
 
-## Screenshots
+## Mac template references
+
+The Mac app is the design reference for the Windows and Linux beta. Compare the same sheet in each column. Select an image to see it at full size.
+
+| View | Mac reference | Windows and Linux beta preview |
+| --- | --- | --- |
+| New Sheet | [![Mac New Sheet chooser](screenshots/mac/New-Sheet.jpeg)](screenshots/mac/New-Sheet.jpeg) | [![Beta template gallery](screenshots/Templates.png)](screenshots/Templates.png) |
+| Task Essentials | [![Mac Task Essentials](screenshots/mac/Task-Essentials.jpeg)](screenshots/mac/Task-Essentials.jpeg) | [![Beta Task Essentials](screenshots/Task-Essentials.png)](screenshots/Task-Essentials.png) |
+| Task Manager | [![Mac Task Manager](screenshots/mac/Task-Manager.jpeg)](screenshots/mac/Task-Manager.jpeg) | [![Beta Task Manager](screenshots/Task-Manager.png)](screenshots/Task-Manager.png) |
+
+**Task Essentials** has six columns for personal work. The Mac sheet uses colored dropdowns for status, complexity and priority. Look for the status icon beside the label and the date format in the Due date column.
+
+**Task Manager** has ten columns for assigning and estimating work. Compare the numbered rows, assignee, complexity dots and hour labels, category colors and estimates in minutes.
+
+### What to test
+
+1. Open a new sheet and try each template with example tasks enabled and disabled.
+2. Change a status, filter the sheet and check that the correct row appears in Today. Untouched examples should stay out of task counts.
+3. Start a timer from a row. **Log Focus** should leave it open. **Done** should complete that row. Reopen the app and check the saved status and dropdown choices.
+
+## More beta screenshots
 
 The shared interface is shown with fictional data in a browser preview. Desktop storage, integrations and window controls can differ.
 
-| Onboarding | Templates |
+| Onboarding | Settings |
 | --- | --- |
-| ![Walkthrough](screenshots/Onboarding.png) | ![Template gallery](screenshots/Templates.png) |
-| **Task Essentials** | **Task Manager** |
-| ![Task Essentials](screenshots/Task-Essentials.png) | ![Task Manager](screenshots/Task-Manager.png) |
+| ![Walkthrough](screenshots/Onboarding.png) | ![Settings](screenshots/Settings.png) |
 | **Lock In** | **Stats** |
 | ![Timer](screenshots/Lock-In.png) | ![Focus history](screenshots/Stats.png) |
-
-![Settings](screenshots/Settings.png)
 
 ## Send feedback
 
