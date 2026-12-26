@@ -11,6 +11,7 @@ No account required for local tasks, timers or history. Use a copy of your sprea
 | --- | --- | --- |
 | Windows 11 | [Setup EXE](https://github.com/IamHamud/LockFocus/releases/download/v1.0.0-beta.1/LockFocus-1.0.0-beta.1-windows-x64-setup.exe) | You want to install for your Windows user account. |
 | Debian 12 and compatible Linux distributions | [DEB](https://github.com/IamHamud/LockFocus/releases/download/v1.0.0-beta.1/LockFocus-1.0.0-beta.1-linux-amd64.deb) | You want an installed app with a launcher entry. |
+| Fedora 44 | [RPM](https://github.com/IamHamud/LockFocus/releases/download/v1.0.0-beta.1/LockFocus-1.0.0-beta.1-fedora-x86_64.rpm) | You want to install with DNF and open the app from the desktop menu. |
 | Linux | [AppImage](https://github.com/IamHamud/LockFocus/releases/download/v1.0.0-beta.1/LockFocus-1.0.0-beta.1-linux-x86_64.AppImage) | You want to run the app without installing a package. |
 
 [Beta release, checksums and third-party notices](https://github.com/IamHamud/LockFocus/releases/tag/v1.0.0-beta.1)
@@ -31,6 +32,15 @@ Open a terminal in the download folder and run the following command. Then open 
 sudo apt install ./LockFocus-1.0.0-beta.1-linux-amd64.deb
 ```
 
+**Fedora RPM**
+Open a terminal in the download folder and run the following command. DNF installs the required libraries. Open **Lock & Focus** from the applications menu or run `lockfocus`.
+
+```sh
+sudo dnf install ./LockFocus-1.0.0-beta.1-fedora-x86_64.rpm
+```
+
+To uninstall, run `sudo dnf remove lockfocus`.
+
 **Linux AppImage**  
 In the download folder, make the file executable and run it.
 
@@ -40,6 +50,10 @@ chmod +x LockFocus-1.0.0-beta.1-linux-x86_64.AppImage
 ```
 
 The AppImage needs FUSE, glibc 2.36 or newer, GTK 3, WebKitGTK 4.1 and Ayatana AppIndicator. If FUSE is unavailable, try adding `--appimage-extract-and-run` to the launch command. On Debian, the DEB can install missing dependencies for you.
+
+## Verify your download
+
+Download [SHA256SUMS](https://github.com/IamHamud/LockFocus/releases/download/v1.0.0-beta.1/SHA256SUMS) into the same folder as your installer. On Linux, run `sha256sum --check --ignore-missing SHA256SUMS` and look for `OK` beside your file. On Windows, run `Get-FileHash .\LockFocus-1.0.0-beta.1-windows-x64-setup.exe -Algorithm SHA256` in PowerShell and compare the result with the EXE entry in SHA256SUMS.
 
 ## Try your first session
 
